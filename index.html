@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        body {
+            margin: 0;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            background-color: #fff8e7;
+            color: #4a3b2a;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #fff1b8, #ffd6e8, #d8f5c8);
+            color: #7a4f24;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+        h2 {
+            color: #b86b2b;
+        }
+        main {
+            width: 900px;
+            position: relative;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .about, .recipes, .gallery {
+            margin: 20px 0;
+            position: relative;
+            padding: 20px;
+            background-color: #fffdf5;
+            border: 3px dashed #f1c27d;
+            overflow: auto;
+        }
+        .gallery{
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .gallery img {
+            width: 220px;
+            height: 150px;
+            border-radius: 12px;
+            border: 3px solid #d99b5f;
+            transition: transform 0.5s;
+        }
+        .gallery img:hover{
+            transform: scale(1.1);
+        }
+
+        footer {
+            margin: 30px auto 0;
+            background-color: #f6d7a7;
+            color: #5c3b1e;
+            text-align: center;
+            padding: 20px;
+            border: 3px solid #c9894b;
+        }
+    </style>
+</head>
+<body>
+
+  <header class="header">
+    <h1>Великдень </h1>
+    <p>Світле свято радості, весни та добра</p>
+  </header>
+
+  <main>
+
+    <section class="about">
+      <h2>Про свято</h2>
+      <p>
+        Великдень — одне з найважливіших християнських свят, яке символізує
+        воскресіння Ісуса Христа, перемогу життя над смертю та добра над злом.
+      </p>
+
+      <h3>Традиції</h3>
+      <p>
+        На Великдень люди відвідують церкву, освячують великодні кошики,
+        вітаються словами “Христос воскрес!” та збираються за святковим столом.
+      </p>
+
+      <h3>Символи 🥚</h3>
+      <p>
+        Головними символами свята є писанки, крашанки, паска, свічка,
+        великодній кошик та весняні квіти.
+      </p>
+    </section>
+
+    <section class="recipes">
+      <h2>Великодні рецепти</h2>
+
+      <h3>Паска</h3>
+      <p>
+        Традиційний солодкий великодній хліб, який прикрашають глазур’ю,
+        посипкою або сухофруктами.
+      </p>
+
+      <h3>Крашанки</h3>
+      <p>
+        Варені яйця, пофарбовані у яскраві кольори. Вони символізують життя,
+        оновлення та радість.
+      </p>
+
+      <h3>Сирна паска</h3>
+      <p>
+        Ніжна святкова страва з сиру, масла, цукру, родзинок та ванілі.
+      </p>
+    </section>
+
+    <section class="gallery">
+      <h2>Галерея</h2>
+
+      <div>
+        <img src="img/1.jpg" alt="1">
+        <img src="img/2.jpeg" alt="2">
+        <img src="img/3.jpg" alt="3">
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Контактна інформація</p>
+    <p>Email: easter2026@example.com</p>
+    <p>Телефон: +380 00 000 00 00</p>
+  </footer>
+
+</body>
+</html>
